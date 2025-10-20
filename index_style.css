@@ -1,0 +1,112 @@
+header {
+    background-color: navy;
+    padding: 1px;
+}
+body {
+    background-color: darkgrey;
+}
+hr {
+    background-color: darkblue;
+    height: 2px;
+}
+a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 93%;
+    text-align: right;
+}
+label {
+    color: white;
+    text-align: right;
+    margin-right: 10%;
+}
+a:hover {
+    color: lightblue;
+}
+#page_intro {
+    position: relative;
+    background-color: black;
+    color: white;
+    height: auto;
+    width: auto;
+    padding: 1px;
+}
+#sign_up {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+#youtube_container {
+    display: inline-block;
+    text-align: right;
+    margin-right: 5%;
+    margin-left: 76%;
+    margin-bottom: 10%;
+}
+#reviews {
+    display: flex;
+    justify-content: space-around;
+    background-color: navy;
+    height: 25vh;
+}
+#div_intro {
+    color: white;
+}
+#silent_hill_f {
+    display: flex;
+    border: 2px solid lightblue;
+    height: 80%;
+    width: 33%;
+    justify-content: flex-start;
+    background-color: white;
+    margin: 2px;
+}
+#Soma {
+    display: flex;
+    border: 2px solid lightblue;
+    justify-content: center;
+    height: 80%;
+    width: 33%;
+    text-align: center;
+    background-color: white;
+    margin: 2px;
+}
+#Harold_Halibut {
+    display: flex;
+    justify-content: flex-end;
+    border: 2px solid lightblue;
+    height: 80%;
+    width: 33%;
+    background-color: white;
+    margin: 2px;
+}
+#quote_zone {
+    height: 50px;
+    width: auto;
+}
+#blizz_quote {
+    font-style: italic;
+    font-size: 30px;
+    text-align: center;
+}
+#finish {
+    position: relative;
+    height: 20vh;
+    width: 20vw;
+    background-color: lightblue;
+    text-align: center;
+    margin-left: 40%;
+    margin-right: 45%;
+}
+#sign_up_2 {
+    position: absolute;
+    width: auto;
+    bottom: 0;
+    align-items: center;
+    margin-bottom: 5px;
+    margin-left: -20px;
+
+}
